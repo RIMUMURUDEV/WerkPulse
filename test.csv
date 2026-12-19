@@ -1,0 +1,181 @@
+Tag,Anlage,Grad,Schwingung,Grund,Minuten,Ausfall,Risiko
+121,Förderband,60.62,4.14,Kein Stopp,0,0,0.02533
+121,Presse,69.05,4.3,Kein Stopp,0,0,0.06312
+121,Roboter,51.15,3.37,Umrüstung,18,0,0.00598
+122,Förderband,73.13,6.62,Kein Stopp,0,0,0.32294
+122,Presse,73.0,3.95,Kein Stopp,0,0,0.07346
+122,Roboter,67.2,2.03,Kein Stopp,0,0,0.01216
+123,Förderband,82.89,4.74,Technik,44,1,0.26591
+123,Presse,70.56,3.46,Technik,80,1,0.04284
+123,Roboter,71.15,3.77,Kein Stopp,0,0,0.05518
+124,Förderband,54.73,1.43,Kein Stopp,0,0,0.00235
+124,Presse,49.32,2.66,Kein Stopp,0,0,0.00311
+124,Roboter,64.76,4.15,Kein Stopp,0,0,0.03813
+125,Förderband,59.25,3.4,Kein Stopp,0,0,0.01364
+125,Presse,59.3,2.16,Kein Stopp,0,0,0.00604
+125,Roboter,65.5,2.68,Kein Stopp,0,0,0.01576
+126,Förderband,54.19,3.44,Kein Stopp,0,0,0.00848
+126,Presse,59.73,2.22,Kein Stopp,0,0,0.00656
+126,Roboter,72.52,3.72,Umrüstung,9,0,0.06086
+127,Förderband,57.1,3.54,Umrüstung,34,0,0.01209
+127,Presse,67.02,2.26,Kein Stopp,0,0,0.0139
+127,Roboter,60.81,4.26,Kein Stopp,0,0,0.0279
+128,Förderband,62.47,2.34,Kein Stopp,0,0,0.00933
+128,Presse,59.92,1.91,Umrüstung,8,0,0.00544
+128,Roboter,71.26,5.09,Kein Stopp,0,0,0.1247
+129,Förderband,57.82,1.76,Umrüstung,16,0,0.00399
+129,Presse,58.18,4.31,Kein Stopp,0,0,0.02229
+129,Roboter,66.93,5.8,Technik,64,1,0.12905
+130,Förderband,55.43,2.78,Umrüstung,35,0,0.00619
+130,Presse,75.68,4.33,Umrüstung,9,0,0.11791
+130,Roboter,52.48,1.79,Kein Stopp,0,0,0.00239
+131,Förderband,65.93,3.62,Umrüstung,39,0,0.03035
+131,Presse,61.05,3.23,Kein Stopp,0,0,0.01457
+131,Roboter,59.85,2.86,Kein Stopp,0,0,0.01014
+132,Förderband,59.91,4.02,Kein Stopp,0,0,0.02186
+132,Presse,67.67,6.18,Technik,103,1,0.17057
+132,Roboter,52.44,1.4,Umrüstung,12,0,0.00184
+133,Förderband,64.51,5.75,Kein Stopp,0,0,0.10106
+133,Presse,57.23,1.44,Kein Stopp,0,0,0.00304
+133,Roboter,59.27,3.31,Umrüstung,32,0,0.01288
+134,Förderband,66.34,4.4,Kein Stopp,0,0,0.05202
+134,Presse,48.17,2.33,Umrüstung,17,0,0.00222
+134,Roboter,60.0,1.9,Material,32,0,0.00545
+135,Förderband,67.7,5.33,Kein Stopp,0,0,0.10473
+135,Presse,49.24,2.87,Kein Stopp,0,0,0.00354
+135,Roboter,50.25,3.61,Kein Stopp,0,0,0.00641
+136,Förderband,73.95,6.61,Kein Stopp,0,0,0.33969
+136,Presse,59.98,2.19,Kein Stopp,0,0,0.00659
+136,Roboter,59.48,3.59,Kein Stopp,0,0,0.01581
+137,Förderband,75.43,5.45,Kein Stopp,0,0,0.21582
+137,Presse,71.08,3.21,Kein Stopp,0,0,0.03838
+137,Roboter,58.68,3.45,Kein Stopp,0,0,0.01332
+138,Förderband,75.7,5.81,Kein Stopp,0,0,0.26447
+138,Presse,63.33,4.1,Kein Stopp,0,0,0.03215
+138,Roboter,61.34,4.4,Kein Stopp,0,0,0.03216
+139,Förderband,69.39,4.87,Technik,141,1,0.09254
+139,Presse,59.85,3.1,Material,37,0,0.01188
+139,Roboter,74.74,3.64,Material,19,0,0.07129
+140,Förderband,60.43,2.39,Kein Stopp,0,0,0.00787
+140,Presse,61.31,4.03,Material,38,0,0.02523
+140,Roboter,65.91,5.71,Kein Stopp,0,0,0.11188
+141,Förderband,60.88,1.28,Kein Stopp,0,0,0.00394
+141,Presse,59.98,2.02,Kein Stopp,0,0,0.00589
+141,Roboter,67.39,5.24,Umrüstung,21,0,0.09649
+142,Förderband,61.32,2.59,Material,30,0,0.00982
+142,Presse,70.63,3.92,Kein Stopp,0,0,0.05773
+142,Roboter,66.44,5.55,Kein Stopp,0,0,0.10666
+143,Förderband,57.03,3.68,Kein Stopp,0,0,0.01316
+143,Presse,60.57,3.47,Kein Stopp,0,0,0.01627
+143,Roboter,67.0,5.79,Kein Stopp,0,0,0.12909
+144,Förderband,61.09,3.14,Umrüstung,12,0,0.01379
+144,Presse,66.38,4.97,Material,39,0,0.07458
+144,Roboter,72.4,6.37,Umrüstung,23,0,0.27283
+145,Förderband,56.33,1.89,Kein Stopp,0,0,0.00375
+145,Presse,61.52,3.4,Kein Stopp,0,0,0.01707
+145,Roboter,67.11,5.17,Umrüstung,6,0,0.09016
+146,Förderband,64.6,3.34,Kein Stopp,0,0,0.02222
+146,Presse,68.84,5.92,Kein Stopp,0,0,0.16278
+146,Roboter,80.25,4.76,Technik,46,1,0.21977
+147,Förderband,61.34,5.28,Kein Stopp,0,0,0.05641
+147,Presse,78.08,5.55,Material,22,0,0.27736
+147,Roboter,48.83,2.65,Umrüstung,36,0,0.00294
+148,Förderband,63.25,3.5,Kein Stopp,0,0,0.0216
+148,Presse,72.57,6.08,Technik,91,1,0.23926
+148,Roboter,49.21,2.4,Kein Stopp,0,0,0.00258
+149,Förderband,54.04,4.68,Kein Stopp,0,0,0.0189
+149,Presse,57.65,3.01,Material,30,0,0.009
+149,Roboter,54.16,2.15,Kein Stopp,0,0,0.00359
+150,Förderband,66.59,5.46,Kein Stopp,0,0,0.10245
+150,Presse,63.49,1.72,Material,27,0,0.00685
+150,Roboter,57.9,1.6,Kein Stopp,0,0,0.00362
+151,Förderband,68.63,5.01,Umrüstung,29,0,0.09399
+151,Presse,68.29,3.32,Kein Stopp,0,0,0.03144
+151,Roboter,61.24,5.09,Kein Stopp,0,0,0.04955
+152,Förderband,75.42,4.89,Kein Stopp,0,0,0.15912
+152,Presse,58.52,2.24,Kein Stopp,0,0,0.00589
+152,Roboter,67.65,2.85,Kein Stopp,0,0,0.02177
+153,Förderband,64.25,5.98,Umrüstung,13,0,0.11324
+153,Presse,56.32,3.93,Kein Stopp,0,0,0.01447
+153,Roboter,58.97,3.5,Kein Stopp,0,0,0.01417
+154,Förderband,70.15,5.55,Umrüstung,34,0,0.14765
+154,Presse,64.75,3.98,Material,31,0,0.03415
+154,Roboter,62.13,2.45,Kein Stopp,0,0,0.0097
+155,Förderband,73.66,6.1,Kein Stopp,0,0,0.2623
+155,Presse,59.11,2.43,Kein Stopp,0,0,0.00709
+155,Roboter,63.56,2.9,Kein Stopp,0,0,0.01503
+156,Förderband,76.68,4.53,Kein Stopp,0,0,0.14448
+156,Presse,64.0,4.71,Umrüstung,17,0,0.05066
+156,Roboter,62.9,4.85,Material,35,0,0.04986
+157,Förderband,64.51,6.85,Technik,137,1,0.18976
+157,Presse,66.18,3.98,Material,38,0,0.03921
+157,Roboter,65.33,3.48,Kein Stopp,0,0,0.02614
+158,Förderband,56.28,2.53,Kein Stopp,0,0,0.00571
+158,Presse,70.65,4.36,Kein Stopp,0,0,0.07607
+158,Roboter,63.56,5.44,Umrüstung,19,0,0.07673
+159,Förderband,57.4,3.37,Kein Stopp,0,0,0.01113
+159,Presse,61.96,4.48,Kein Stopp,0,0,0.03596
+159,Roboter,71.5,4.36,Kein Stopp,0,0,0.08229
+160,Förderband,56.71,2.68,Kein Stopp,0,0,0.00659
+160,Presse,70.12,3.34,Technik,41,1,0.03803
+160,Roboter,73.22,7.11,Kein Stopp,0,0,0.40028
+161,Förderband,65.51,2.62,Kein Stopp,0,0,0.01516
+161,Presse,61.6,3.1,Kein Stopp,0,0,0.01413
+161,Roboter,71.85,5.25,Kein Stopp,0,0,0.14396
+162,Förderband,70.2,3.75,Umrüstung,33,0,0.04978
+162,Presse,59.26,2.84,Kein Stopp,0,0,0.00944
+162,Roboter,68.13,5.93,Kein Stopp,0,0,0.15417
+163,Förderband,59.13,3.69,Kein Stopp,0,0,0.01631
+163,Presse,52.9,2.61,Material,6,0,0.0043
+163,Roboter,67.08,6.79,Technik,82,1,0.22552
+164,Förderband,64.17,4.84,Umrüstung,31,0,0.0559
+164,Presse,57.77,2.61,Kein Stopp,0,0,0.00699
+164,Roboter,62.61,2.49,Kein Stopp,0,0,0.01044
+165,Förderband,64.19,4.11,Kein Stopp,0,0,0.03517
+165,Presse,63.11,2.51,Umrüstung,33,0,0.01112
+165,Roboter,58.77,2.68,Kein Stopp,0,0,0.00809
+166,Förderband,66.59,3.76,Kein Stopp,0,0,0.03542
+166,Presse,65.09,2.86,Kein Stopp,0,0,0.01703
+166,Roboter,57.51,3.8,Umrüstung,7,0,0.01494
+167,Förderband,77.04,4.5,Kein Stopp,0,0,0.14648
+167,Presse,65.44,4.07,Kein Stopp,0,0,0.03868
+167,Roboter,62.29,3.11,Kein Stopp,0,0,0.01522
+168,Förderband,60.06,6.09,Kein Stopp,0,0,0.08279
+168,Presse,74.72,3.6,Kein Stopp,0,0,0.06942
+168,Roboter,65.94,2.98,Kein Stopp,0,0,0.02003
+169,Förderband,72.87,4.72,Kein Stopp,0,0,0.11568
+169,Presse,66.93,6.0,Material,12,0,0.14481
+169,Roboter,67.86,3.15,Umrüstung,40,0,0.02701
+170,Förderband,68.92,5.39,Kein Stopp,0,0,0.12097
+170,Presse,78.26,4.98,Kein Stopp,0,0,0.21084
+170,Roboter,67.32,5.3,Kein Stopp,0,0,0.09941
+171,Förderband,70.94,5.56,Technik,118,1,0.1588
+171,Presse,75.07,4.76,Kein Stopp,0,0,0.14348
+171,Roboter,58.81,3.42,Material,25,0,0.01323
+172,Förderband,63.41,1.89,Umrüstung,15,0,0.00761
+172,Presse,76.44,5.58,Umrüstung,40,0,0.24935
+172,Roboter,65.02,3.29,Kein Stopp,0,0,0.02241
+173,Förderband,65.25,2.92,Kein Stopp,0,0,0.018
+173,Presse,74.59,4.13,Umrüstung,12,0,0.09491
+173,Roboter,65.04,4.65,Kein Stopp,0,0,0.05385
+174,Förderband,56.9,3.43,Umrüstung,32,0,0.01102
+174,Presse,74.46,5.45,Technik,50,1,0.19981
+174,Roboter,70.13,3.8,Kein Stopp,0,0,0.05104
+175,Förderband,57.95,3.9,Kein Stopp,0,0,0.01666
+175,Presse,53.57,1.66,Material,5,0,0.00244
+175,Roboter,74.24,5.27,Kein Stopp,0,0,0.17805
+176,Förderband,59.25,2.67,Kein Stopp,0,0,0.00842
+176,Presse,57.84,1.02,Umrüstung,22,0,0.00245
+176,Roboter,77.38,6.32,Umrüstung,20,0,0.37424
+177,Förderband,61.73,3.58,Material,11,0,0.0196
+177,Presse,57.8,2.68,Kein Stopp,0,0,0.00734
+177,Roboter,71.73,5.75,Kein Stopp,0,0,0.18829
+178,Förderband,66.01,4.39,Kein Stopp,0,0,0.0501
+178,Presse,54.42,2.24,Kein Stopp,0,0,0.00391
+178,Roboter,70.47,5.48,Umrüstung,12,0,0.14582
+179,Förderband,49.25,4.04,Kein Stopp,0,0,0.00771
+179,Presse,49.0,2.01,Kein Stopp,0,0,0.00195
+179,Roboter,75.68,5.64,Technik,72,1,0.24263
+180,Förderband,63.55,2.97,Kein Stopp,0,0,0.01573
+180,Presse,62.27,3.24,Kein Stopp,0,0,0.01655
+180,Roboter,58.06,2.14,Kein Stopp,0,0,0.00527
