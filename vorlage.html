@@ -1,0 +1,26 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WerkPulse · Schichtanalyse</title>
+<style>body{background:#edf2f5;color:#142d40;font:16px/1.5 system-ui;margin:auto;max-width:980px;padding:4vw}header{background:#102c40;color:white;padding:28px;border-radius:16px}h1,h2,p{margin:0 0 12px}small{color:#86e3cf;letter-spacing:2px}section{background:white;border-radius:14px;padding:22px;margin-top:16px}label{display:inline-block;margin:8px 18px 8px 0}input,select,button{accent-color:#007d76;font:inherit;max-width:140px;padding:5px}b{font-size:28px;display:block}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}i{display:block;background:#00867d;height:14px;margin:6px 0 15px;border-radius:4px}td,th{text-align:left;padding:7px;border-bottom:1px solid #dae4ed}table{width:100%;white-space:nowrap}button{background:white;border:1px solid;border-radius:6px;cursor:pointer}@media print{button,details{display:none}}</style>
+<header><small>WERKPULSE / SIMULATION</small><h1>Wann lohnt sich eine Warnung?</h1>Testzeitraum · Tag 121 bis 180 · Synthetische Daten</header>
+<section><label>Anlage <select id="anlage"><option>Alle</option><option>Presse</option><option>Roboter</option><option>Förderband</option></select></label><label>Warnschwelle <input type="range" min="1" max="60" value="10" id="grenze"><output id="wert"></output></label><label>€ je Stillstandsminute <input type="number" min="0" value="20" id="kosten"></label><button onclick="print()">Drucken / PDF</button></section>
+<main id="karten"></main><section><h2>Technische Ausfälle</h2><p id="satz"></p><div id="vergleich"></div>Eine Warnung gilt jeweils für die beginnende Schicht. Die Schwelle ändert nur die Warnungen, nicht die simulierten Ereignisse.</section>
+<section><h2>Stillstand nach Ursache</h2><div id="balken"></div>Kosten sind eine Modellrechnung ohne Nachholeffekte. Die Minuten zählen je Anlage, auch bei parallelem Stillstand.</section>
+<section style="overflow:auto"><details><summary>Messwerte und Ereignisse</summary><table id="liste"></table></details></section>
+<script>
+const daten=DATEN_JSON;
+const el=id=>document.getElementById(id);
+function zeige(){
+const d=daten.filter(r=>el('anlage').value==='Alle'||r.Anlage===el('anlage').value);
+const schwelle=+el('grenze').value;
+el('wert').value=schwelle+' %';
+const summe=a=>a.reduce((s,r)=>s+r.Minuten,0),min=summe(d),aus=d.filter(r=>r.Ausfall).length;
+const alarm=(r,g)=>r.Risiko*100>=g;
+function bilanz(g){let a=d.filter(r=>alarm(r,g)),t=a.filter(r=>r.Ausfall).length;return [t,a.length-t,aus-t]}
+let [t,f,v]=bilanz(schwelle);
+el('karten').innerHTML=[[d.length,'Schichten'],[min,'Stillstandsminuten'],[(min*Math.max(0,+el('kosten').value)).toLocaleString('de-DE')+' €','Modellkosten'],[f,'Fehlalarme']].map(([n,k])=>'<section><b>'+n+'</b>'+k+'</section>').join('');
+el('satz').textContent=t+' von '+aus+' Ausfällen erkannt · '+v+' übersehen · '+(t+f)+' Warnungen insgesamt';
+el('vergleich').innerHTML=[10,20].map(g=>g+' % → '+bilanz(g)[0]+' Treffer, '+bilanz(g)[1]+' Fehlalarme<br>').join('')+'<hr>';
+el('balken').innerHTML=['Technik','Material','Umrüstung'].map(k=>{let m=summe(d.filter(r=>r.Grund===k));return k+' · '+m+' min<i style="width:'+100*m/min+'%"></i>'}).join('');
+el('liste').innerHTML='<tr><th>Tag<th>Anlage<th>°C<th>mm/s<th>Risiko<th>Warnung<th>Grund<th>Min.</tr>'+d.map(r=>'<tr><td>'+[r.Tag,r.Anlage,r.Grad,r.Schwingung,(100*r.Risiko).toFixed(1)+' %',alarm(r,schwelle)?'Ja':'Nein',r.Grund,r.Minuten].join('<td>')+'</tr>').join('')
+}
+document.addEventListener('input',zeige);zeige()
+</script></html>
